@@ -3,8 +3,8 @@
 	<img src="http://moy-sistemshik.ru/uploads/posts/2014-08/1408613637_poleznye-programmy.jpg" alt="">
 	<h1>Фреймворки</h1>
 	<ul>
-		<li>Bootstrap:<a  href="http://getbootstrap.com/" taget="_blank">Bootstrap Сетка</a></li>
-		<li>jQuery:<a taget="blank" href="http://jquery.com/">Jquery</a> </li>
+		<li>Bootstrap:<a  href="http://getbootstrap.com/" target="_blank">Bootstrap Сетка</a></li>
+		<li>jQuery:<a target="blank" href="http://jquery.com/">Jquery</a> </li>
 		<li>Bourbon:<a taget="blank" href="http://bourbon.io/">Коллекция миксинов для Sass</a></li>
 		<li>SASS:<a taget="blank" href="http://sass-lang.com/">SASS препроцессор</a></li>
 		<li>Wordpress:<a taget="blank" href="http://ru.wordpress.org/">Вордпресс Популярная CMS</a></li>
