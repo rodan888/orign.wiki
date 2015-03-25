@@ -1,7 +1,7 @@
 <div>
 	<h1>Инструменты для роботы</h1>
 	<img src="http://moy-sistemshik.ru/uploads/posts/2014-08/1408613637_poleznye-programmy.jpg" alt="">
-	<h1>Фреймворки</h1>
+	<h3>Фреймворки</h3>
 	<ul>
 		<li>Bootstrap:<a  href="http://getbootstrap.com/" target="_blank">Bootstrap Сетка</a></li>
 		<li>jQuery:<a target="blank" href="http://jquery.com/">Jquery</a> </li>
@@ -9,7 +9,7 @@
 		<li>SASS:<a target="blank" href="http://sass-lang.com/">SASS препроцессор</a></li>
 		<li>Wordpress:<a target="blank" href="http://ru.wordpress.org/">Вордпресс Популярная CMS</a></li>
 	</ul>	
-	<h1>Плагины</h1>
+	<h3>Плагины</h3>
 	<ul>
 		<li>Pixelcog:<a target="blank" href="http://pixelcog.github.io/parallax.js/">Параллакс скролл</a></li>
 		<li>Magnific-Popup:<a target="blank" href="http://dimsemenov.com/plugins/magnific-popup/">Магнифик попап менеджер</a></li>
@@ -17,7 +17,7 @@
 		<li>Animate:<a target="blank" href="http://daneden.github.io/animate.css/">Анимация елементов страницы</a></li>
 		<li>Mixitup:<a target="blank" href="https://mixitup.kunkalabs.com/">Интересный плагин одбор по id для портфолио</a></li>
 	</ul>	
-	<h1>Ресурсы</h1>
+	<h3>Ресурсы</h3>
 	<ul>
 		<li>Stocksnap:<a target="blank" href="https://stocksnap.io/">Качественные бесплатные фото</a></li>
 		<li>Wireframe.cc:<a target="blank" href="https://wireframe.cc/fEKu0b">Скетчинг ресурс</a></li>
@@ -26,7 +26,7 @@
 		<li>Font-awesome:<a target="blank" href="http://fortawesome.github.io/Font-Awesome/">Иконки в шрифтах</a></li>
 		<li>Fontsquirrel:<a target="blank" href="http://www.fontsquirrel.com/fonts/raleway">Бесплатные шрифты (конвертор) </a></li>
 	</ul>
-	<h1>Софт</h1>
+	<h3>Софт</h3>
 	<ul>
 		<li>Inkscape:<a target="blank" href="https://inkscape.org/ru/">Редактор SVG </a></li>
 		<li>Koala:<a target="blank" href="http://koala-app.com/">компилятор для SASS</a></li>
