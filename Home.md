@@ -1,6 +1,6 @@
 <div>
 	<h1>Инструменты для роботы</h1>
-	<img src="https://www.ab-engine.ru/img/polars/01_toolsets/01-06-83_1875_s1_tool_set-357_tools_big.jpg" alt="">
+	<img src="http://moy-sistemshik.ru/uploads/posts/2014-08/1408613637_poleznye-programmy.jpg" alt="">
 	<h1>Фреймворки</h1>
 	<ul>
 		<li>Bootstrap:<a taget="blank" href="http://getbootstrap.com/">Bootstrap Сетка</a></li>
