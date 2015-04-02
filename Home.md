@@ -16,6 +16,7 @@
 		<li>Page scroll to id:<a target="blank" href="https://github.com/malihu/page-scroll-to-id">Плавный Скролл по id</a></li>
 		<li>Animate:<a target="blank" href="http://daneden.github.io/animate.css/">Анимация елементов страницы</a></li>
 		<li>Mixitup:<a target="blank" href="https://mixitup.kunkalabs.com/">Интересный плагин одбор по id для портфолио</a></li>
+                <li>jqBootstrapValidation:<a target="blank" http://reactiveraven.github.io/jqBootstrapValidation/">Валидатор форм</a></li>
 	</ul>	
 	<h3>Ресурсы</h3>
 	<ul>
