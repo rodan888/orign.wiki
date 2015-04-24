@@ -27,6 +27,7 @@
 		<li>Font-awesome:<a target="blank" href="http://fortawesome.github.io/Font-Awesome/">Иконки в шрифтах</a></li>
 		<li>Fontsquirrel:<a target="blank" href="http://www.fontsquirrel.com/fonts/raleway">Бесплатные шрифты (конвертор) </a></li>
                 <li>fonts4web:<a target="blank" href="http://fonts4web.ru/">Портал шрифтов</a></li>
+                <li>Jquуre Documentation<a target="blank" href="http://jquery-docs.ru/">Документация по jquyre</a></li>
 	</ul>
 	<h3>Софт</h3>
 	<ul>
