@@ -28,6 +28,7 @@
 		<li>Fontsquirrel:<a target="blank" href="http://www.fontsquirrel.com/fonts/raleway">Бесплатные шрифты (конвертор) </a></li>
                 <li>fonts4web:<a target="blank" href="http://fonts4web.ru/">Портал шрифтов</a></li>
                 <li>Jquуre Documentation<a target="blank" href="http://jquery-docs.ru/">Документация по jquyre</a></li>
+<li>twig :<a target="blank" href="http://twig.kron0s.com/a/02-twig-for-template-designers">Документация по Twig</a></li>
 	</ul>
 	<h3>Софт</h3>
 	<ul>
